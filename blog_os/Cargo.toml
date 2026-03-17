@@ -3,9 +3,13 @@ name = "blog_os"
 version = "0.1.0"
 edition = "2024"
 
+[[bin]]
+name = "blog_os"
+test = true
+bench = false
 
 [dependencies]
-bootloader = "0.9"
+bootloader = "0.9.23"
 volatile = "0.2.6"
 lazy_static = { version = "1.0", features = ["spin_no_std"] }
 spin = "0.5.2"
